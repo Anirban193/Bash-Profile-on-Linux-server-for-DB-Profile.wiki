@@ -72,6 +72,21 @@ For Oracle user:
 ## Now, modifying the .bash_profile
 <img width="466" height="28" alt="image" src="https://github.com/user-attachments/assets/b808671e-1603-41d1-a536-8308d22f683b" />
 
+<img width="563" height="506" alt="image" src="https://github.com/user-attachments/assets/322b8211-dd67-4b22-a8d9-e9993e727bc7" />
+<img width="634" height="372" alt="image" src="https://github.com/user-attachments/assets/a4116a04-c71a-4843-a23d-963c4e16d236" />
+<img width="796" height="353" alt="image" src="https://github.com/user-attachments/assets/f49d6052-9f37-41cd-a1eb-86a6439af20d" />
+
+## Now, editing the .PROD_PROFILE
+<img width="521" height="31" alt="image" src="https://github.com/user-attachments/assets/48b26425-8330-4220-b524-52337dc135df" />
+<img width="842" height="374" alt="image" src="https://github.com/user-attachments/assets/d47c4eba-d390-40fa-bd79-a35f7f9ddea2" />
+<img width="692" height="464" alt="image" src="https://github.com/user-attachments/assets/9f7a2a9f-b4f8-4fc2-8d6d-b47fad7bf6a6" />
+<img width="717" height="31" alt="image" src="https://github.com/user-attachments/assets/82176248-f797-436f-88cd-cbba9c18fd25" />
+
+# Verifying Configuration
+
+
+
+
 
 
 
