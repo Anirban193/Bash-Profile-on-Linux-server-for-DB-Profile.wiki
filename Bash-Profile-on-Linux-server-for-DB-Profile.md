@@ -83,6 +83,17 @@ For Oracle user:
 <img width="717" height="31" alt="image" src="https://github.com/user-attachments/assets/82176248-f797-436f-88cd-cbba9c18fd25" />
 
 # Verifying Configuration
+<img width="1148" height="489" alt="image" src="https://github.com/user-attachments/assets/e1b77c49-f730-4a9f-ac50-334205d5a982" />
+
+# Now, lets add path of alertlog file in .bash_profile, so that we can run it automatically.
+
+<img width="525" height="41" alt="image" src="https://github.com/user-attachments/assets/583b588f-1faf-4b6a-8a90-7224951f1493" />
+<img width="920" height="491" alt="image" src="https://github.com/user-attachments/assets/242cf4ff-e839-41f9-8aa6-d7268dfdf04b" />
+<img width="772" height="352" alt="image" src="https://github.com/user-attachments/assets/d5d6ba32-3aa6-4149-a83c-4d156e003d88" />
+
+## Lets test now.
+
+
 
 
 
